@@ -10,7 +10,7 @@ services:
     tmpfs: [/tmp]
     cap_drop: [ALL]
   proxy:
-    image: python:3.14.10-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+    image: python:3.14.10-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
     command: [python, /fixture/proxy.py]
     volumes: [.:/fixture:ro]
     mem_limit: 32m
@@ -31,7 +31,7 @@ services:
     read_only: true
     cap_drop: [ALL]
   tests:
-    image: python:3.14.10-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+    image: python:3.14.10-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
     command: [python, /fixture/test_reuse.py]
     user: "${TEST_UID:?runner supplies uid}:${TEST_GID:?runner supplies gid}"
     volumes: [".:/fixture:ro", "${CONNECTION_EVIDENCE_DIR:?runner supplies evidence directory}:/evidence"]
