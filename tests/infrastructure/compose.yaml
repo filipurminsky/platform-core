@@ -2,7 +2,7 @@
 # volumes. scripts/test-infrastructure.sh supplies a unique project and secrets.
 services:
   kafka:
-    image: confluentinc/cp-kafka:8.4.0
+    image: confluentinc/cp-kafka:8.4.1
     environment:
       KAFKA_NODE_ID: 1
       KAFKA_PROCESS_ROLES: broker,controller
