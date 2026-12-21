@@ -5,7 +5,7 @@
 #
 # Base image is pinned by digest for reproducible, tamper-evident builds;
 # Renovate (dockerfile manager) bumps tag + digest together.
-ARG PYTHON_IMAGE=python:3.14.10-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+ARG PYTHON_IMAGE=python:3.14.10-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
 
 # ---------------------------------------------------------------------------
 # Builder: resolve the locked deps into a venv. uv exists only in this stage.
